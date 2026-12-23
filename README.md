@@ -1,1 +1,1 @@
-# DOM: Light switch - mini project
+# DOM: POST Like - mini project
