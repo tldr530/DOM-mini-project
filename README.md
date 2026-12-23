@@ -1,1 +1,1 @@
-# DOM-mini-project
+# DOM: Light switch - mini project
